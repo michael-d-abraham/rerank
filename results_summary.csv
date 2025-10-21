@@ -1,0 +1,8 @@
+metric,value
+baseline_precision@3,0.6333333333333333
+baseline_recall@3,0.8416666666666668
+baseline_nDCG@3,0.8731540228239348
+llm_precision@3,0.85
+llm_recall@3,0.9333333333333333
+llm_nDCG@3,0.9619857695659674
+ 
